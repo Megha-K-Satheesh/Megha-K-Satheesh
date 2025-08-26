@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="https://itechnasik.com/wp-content/uploads/2023/11/Mern-Stack-Developer.png" alt="MERN Stack Developer Banner" />
+  <img    src="https://private-user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTYxODgwMjgsIm5iZiI6MTc1NjE4NzcyOCwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjU0NDAtODA3Mjg4MjAtZTA2Yi00Zjk2LTljOWUtOWRmNDZmMGNjMGE1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA4MjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwODI2VDA1NTUyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTliOTk3OTE4Y2U2MGI5NGJkODZlZjU4MDk2NWJmYzA3NDU5OWY2YWI3NzI5NTQwNDYyNGU3ZmE1MmE5NjAxNzAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.I3aZIeuP97MsyXn6H6o1CSMMiRGBkvM15mg_FlkDyOo" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Megha K Satheesh</h1>
